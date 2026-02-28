@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christ Miracle World</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+color:#fff;
+}
+
+.overlay{
+background:rgba(0,0,0,0.75);
+min-height:100vh;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,0.2);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo img{
+width:45px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ffcc00;
+}
+
+/* SECTIONS */
+section{
+padding:140px 20px 80px;
+max-width:1100px;
+margin:auto;
+}
+
+.glass{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:40px;
+border:1px solid rgba(255,255,255,0.2);
+box-shadow:0 8px 32px rgba(0,0,0,0.5);
+margin-bottom:40px;
+}
+
+h1,h2{
+margin-bottom:20px;
+}
+
+.btn{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+margin-top:10px;
+}
+
+.btn-youtube{
+background:#ff0000;
+color:#fff;
+}
+
+.btn-whatsapp{
+background:#25D366;
+color:#fff;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+.gallery img{
+width:100%;
+border-radius:15px;
+height:220px;
+object-fit:cover;
+}
+
+iframe{
+width:100%;
+height:250px;
+border-radius:15px;
+}
+
+form input, form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+.video-card{
+text-decoration:none;
+color:#fff;
+background:rgba(255,255,255,0.1);
+padding:15px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.video-card img{
+width:100%;
+border-radius:15px;
+height:200px;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+.video-card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px rgba(255,0,0,0.6);
+}
+
+@media(max-width:768px){
+header{
+flex-direction:column;
+gap:10px;
+}
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<!-- HEADER -->
+<header>
+<div class="logo">
+<img src="CMW.jpg">
+<h2>Christ Miracle World</h2>
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#sermons">Sermons</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#events">Events</a></li>
+<li><a href="#contact">Contact</a></li>
+<li>
+<a href="https://youtube.com/@ChristMiracleWorld" target="_blank">
+<img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" width="30">
+</a>
+</li>
+</ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<div class="glass">
+<h1>Praise The Lord ✝️</h1>
+<p>Saving Souls Through The Word of God.<br>
+Promoting Christian Messages in Telugu & English.</p>
+
+<a href="https://youtube.com/@ChristMiracleWorld" target="_blank">
+<button class="btn btn-youtube">Watch on YouTube</button>
+</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="glass">
+<h2>About Christ Miracle World</h2>
+
+<p>
+Christ Miracle World (CMW) promoting All kind of Christian stuff in Telugu And English. 
+</p> <br>
+<h3>They are...</h3>
+
+<div class="grid">
+<div class="card">Telugu Christian Messages</div>
+<div class="card">Daily Bible Verse In Telugu</div>
+<div class="card">Christian Telugu Songs</div>
+<div class="card">Today God's Promise</div>
+<div class="card">Sunday School Messages</div>
+<div class="card">Missionary Life Stories</div>
+<div class="card">Missionary Life Testimonies</div>
+<div class="card">All People Testimonies</div>
+<div class="card">Inspiration Christian Telugu Messages</div>
+<div class="card">Bible Doubts and Clarifications</div>
+<div class="card">Peoples Miracles in Life</div>
+<div class="card">Gospel Messages In Telugu</div>
+</div>
+</div>
+</section>
+
+
+<section id="sermons">
+<div class="glass">
+<h2>Featured Sermons</h2>
+
+<div class="grid">
+
+<a href="https://youtu.be/TjdmYwK8atU?si=sGCWsQbn6VR9vQ5L" target="_blank" class="video-card">
+<img src="utube1.jpg">
+<p>Powerful Telugu Gospel Message</p>
+</a>
+
+<a href="https://youtu.be/h7Ld90DNl9k?si=4J4kYXqyET4xWRnh" target="_blank" class="video-card">
+<img src="afternoon.jpg">
+<p>Today God's Promise</p>
+</a>
+
+<a href="https://youtu.be/P3ofT6KnjJA?si=vNGUDl0Ub-RM8xmA" target="_blank" class="video-card">
+<img src="nighttime.jpg">
+<p>Christian Testimony</p>
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<div class="glass">
+<h2>Gallery</h2>
+<div class="grid gallery">
+<img src="gallery1.jpg">
+<img src="gallery2.jpg">
+<img src="gallery3.jpg">
+<img src="image1.jpeg">
+<img src="image2.jpeg">
+<img src="image3.jpeg">
+</div>
+</div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+<div class="glass">
+<h2>Upcoming Events</h2>
+<div class="grid">
+<div class="card">Sunday Worship – 9:00 AM</div>
+<div class="card">Friday Prayer – 7:00 PM</div>
+<div class="card">Youth Fellowship – Saturday</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="glass">
+<h2>Contact & Prayer Request</h2>
+<form onsubmit="sendWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<textarea id="message" rows="5" placeholder="Your Prayer Request" required></textarea>
+<button type="submit" class="btn btn-whatsapp">Send to WhatsApp</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+  <iframe 
+src="https://www.google.com/maps?q=Shiloh%20Church%20Saradhi%20Nagar%20Khammam%20507003&output=embed" width="100%" height="300" style="border-radius:15px;" allowfullscreen>
+</iframe>
+<h3>📍 Church Address:</h3>
+<p>
+<strong>Shiloh Church</strong><br>
+Saradhi Nagar,<br>
+Khammam,<br>
+Telangana – 507003<br>
+India
+</p>
+
+<p>
+📧 Email: christmiracleworld@gmail.com
+</p>
+© 2026 Christ Miracle World | Glory to God ✝️
+</footer>
+
+</div>
+
+<script>
+function sendWhatsApp(){
+let name = document.getElementById("name").value;
+let message = document.getElementById("message").value;
+
+let phoneNumber = "917396307396"; 
+
+let text = `Praise The Lord %0AName: ${name}%0APrayer Request:%0A${message}`;
+let url = `https://wa.me/${phoneNumber}?text=${text}`;
+window.open(url,'_blank');
+}
+</script>
+
+</body>
+</html>
